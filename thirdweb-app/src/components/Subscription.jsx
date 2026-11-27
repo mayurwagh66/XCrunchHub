@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { prepareContractCall, readContract } from "thirdweb";
 import Lottie from 'lottie-react';
-import animationData from '../../../animation/rzq6s13pWw.json';
+import animationData from '../animation/rzq6s13pWw.json';
 import { useActiveAccount } from "thirdweb/react";
 import { sepolia } from "thirdweb/chains";
 import { client } from "../client";

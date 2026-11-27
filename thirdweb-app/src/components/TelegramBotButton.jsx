@@ -1,6 +1,6 @@
 import React from 'react';
 import Lottie from 'lottie-react';
-import okrrxQNR5A from '../../../animation/okrrxQNR5A.json';
+import okrrxQNR5A from '../animation/okrrxQNR5A.json';
 
 const TelegramBotButton = () => {
   return (

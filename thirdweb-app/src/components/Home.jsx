@@ -1,10 +1,10 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Lottie from 'lottie-react';
-import animationData from '../../../animation/rzq6s13pWw.json';
+import animationData from '../animation/rzq6s13pWw.json';
 import rocket from '../assets/rocket.json';
-import Y6H8Ciz0IK from '../../../animation/Y6H8Ciz0IK.json';
-import kklEM4rrNE from '../../../animation/kklEM4rrNE.json';
-import c3S8Y4Yque from '../../../animation/c3S8Y4Yque.json';
+import Y6H8Ciz0IK from '../animation/Y6H8Ciz0IK.json';
+import kklEM4rrNE from '../animation/kklEM4rrNE.json';
+import c3S8Y4Yque from '../animation/c3S8Y4Yque.json';
 import { 
     AiOutlineBarChart,
     AiOutlineSafety,
