@@ -6,9 +6,7 @@ import rollupNodePolyfills from 'rollup-plugin-node-polyfills'
 export default defineConfig({
   plugins: [react()],
   define: {
-    global: 'globalThis',
-    // Removed all explicit Buffer definitions to prevent conflicts
-    // Relying solely on rollup-plugin-node-polyfills and Vite's defaults
+    // Removed global: 'globalThis' to prevent corrupting thirdweb wallet imports (e.g. global.safe)
   },
   resolve: {
     alias: {
@@ -20,8 +18,7 @@ export default defineConfig({
   optimizeDeps: {
     esbuildOptions: {
       define: {
-        global: 'globalThis',
-        // Removed all explicit Buffer definitions from here too
+        // Removed global: 'globalThis'
       },
       plugins: [
         // Removed NodeGlobalsPolyfillPlugin and NodeModulesPolyfillPlugin from here
