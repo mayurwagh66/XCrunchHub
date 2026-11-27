@@ -2,7 +2,7 @@
 
 **XCrunchHub** is a powerful DeFi analytics platform that empowers users with blockchain-driven financial insights. Experience next-gen DeFi analytics, smart contract integrations, and AI-powered market analysis—all in one place.
 
-📺 **[Watch Demo Video](https://www.youtube.com/watch?v=ZoMBdVoQzlU)**
+📺 **[Watch Demo Video](https://www.youtube.com/watch?v=ZoMBdVoQzlU)** | 🌐 **[Live App](https://thirdweb-app-iota.vercel.app)** | ⚙️ **[Backend API](https://backend-ruby-xi-36.vercel.app)**
 
 <img width="1919" height="983" alt="Dashboard_1 1" src="https://github.com/user-attachments/assets/0e0d46d2-9e5d-48c9-858f-7bc870728266" />
 <img width="1919" height="982" alt="Dashboard_1 3" src="https://github.com/user-attachments/assets/c5ea353f-7d7b-45ef-b023-d4e4321ece59" />
